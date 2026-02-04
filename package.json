@@ -1,0 +1,24 @@
+{
+  "name": "calculator",
+  "version": "1.0.0",
+  "description": "A simple JavaScript module that provides functions for all of the basic math operators you typically find on calculators.",
+  "main": "calculator.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "jest": "^29.7.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MohammedElHamraoui/calculator.git"
+  },
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/MohammedElHamraoui/calculator/issues"
+  },
+  "homepage": "https://github.com/MohammedElHamraoui/calculator#readme"
+}
