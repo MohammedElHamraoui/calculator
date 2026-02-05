@@ -1,13 +1,5 @@
-// Your calculator is going to contain functions for all of the basic math operators
-// you typically find on calculators, so start by creating functions for the following
-// items and testing them in your browser’s console:
-// add
-// subtract
-// multiply
-// divide
-
-const add = function (...args) {
-  return args.reduce((sum, current) => sum + current, 0);
+const add = function (param1, param2) {
+  return param1 + param2;
 };
 
 const subtract = function (param1, param2) {
@@ -25,9 +17,28 @@ const div = function (param1, param2) {
   return param1 / param2;
 };
 
-module.exports = {
-  add,
-  subtract,
-  multiply,
-  div,
+const operate = function (operator, num1, num2) {
+  switch (operator) {
+    case "+":
+      return add(num1, num2);
+    case "-":
+      return subtract(num1, num2);
+    case "*":
+      return multiply(num1, num2);
+    case "/":
+      return div(num1, num2);
+    default:
+      throw new Error("Invalid operator.");
+  }
 };
+
+// Export for Node.js (tests) without breaking the browser
+if (typeof module !== "undefined" && module.exports) {
+  module.exports = {
+    add,
+    subtract,
+    multiply,
+    div,
+    operate,
+  };
+}

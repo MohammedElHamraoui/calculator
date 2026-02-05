@@ -44,18 +44,18 @@ describe("div", () => {
   test("throws an error when dividing by zero", () => {
     expect(() => calculator.div(10, 0)).toThrow("Cannot divide by zero.");
   });
+});
 
-  describe("multiply", () => {
-    test("multiplies two numbers", () => {
-      expect(calculator.multiply(4, 5)).toBe(20);
-    });
+describe("multiply", () => {
+  test("multiplies two numbers", () => {
+    expect(calculator.multiply(4, 5)).toBe(20);
+  });
 
-    test("multiplies by zero", () => {
-      expect(calculator.multiply(7, 0)).toBe(0);
-    });
+  test("multiplies by zero", () => {
+    expect(calculator.multiply(7, 0)).toBe(0);
+  });
 
-    test("multiplies negative numbers", () => {
-      expect(calculator.multiply(-3, 6)).toBe(-18);
-    });
+  test("multiplies negative numbers", () => {
+    expect(calculator.multiply(-3, 6)).toBe(-18);
   });
 });

@@ -1,0 +1,100 @@
+body {
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+  background-color: #f0f0f0;
+  color: #333;
+  display: flex;
+  flex-direction: column;
+}
+
+.main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+h1 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.calculator {
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  padding: 10px;
+  background-color: #fff;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+.display {
+  width: 100%;
+  height: 50px;
+  background-color: #eee;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding: 0 10px;
+  font-size: 2em;
+  box-sizing: border-box;
+  border-radius: 3px;
+}
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  width: 255px;
+}
+.button {
+  width: 60px;
+  height: 60px;
+  font-size: 1.5em;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+  background-color: #f9f9f9;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-sizing: border-box;
+  transition:
+    filter 0.1s,
+    transform 0.1s;
+}
+
+.button:hover {
+  filter: brightness(0.95);
+}
+
+.button:active,
+.button.active {
+  filter: brightness(0.9);
+  transform: translateY(2px);
+}
+.button.function {
+  /* A neutral color for function buttons like Clear and Backspace */
+  background-color: #ddd;
+  color: #333;
+}
+.button.operator {
+  background-color: #ffe0b2;
+}
+.button.equals {
+  background-color: #a5d6a7;
+}
+.button.clear {
+  background-color: #ef9a9a;
+  width: 125px;
+}
+.button.zero {
+  /* Make the zero button span two columns */
+  width: 125px;
+}
+
+footer {
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.9rem;
+  color: #666;
+}
